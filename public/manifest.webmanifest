@@ -1,0 +1,19 @@
+{
+  "name": "TRINO AI",
+  "short_name": "TRINO",
+  "description": "Intelligence at Speed.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0d13",
+  "theme_color": "#0b0d13",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./trino-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
